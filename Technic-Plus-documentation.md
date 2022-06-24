@@ -32,9 +32,7 @@ See [README.md](https://github.com/mt-mods/technic/blob/master/README.md) for ba
 
 | Command                               | Description
 | ------------------------------------- | --------------------
-| /technic_flush_switch_cache           | Clears the switching station cache (stops all unloaded switches)
-| /powerctrl [on\|off]                  | Enable/disable technic power distribution globally, stops globalstep execution but does not remove any data.
 | /technic_get_active_networks [minlag] | List all active networks with additional network data
-
-## /technic_clear_network_data
-removes all networks and network nodes from the cache
+| /powerctrl [on\|off]                  | Enable/disable technic power distribution globally, stops globalstep execution but does not remove any data.
+| /technic_flush_switch_cache           | Stops all active networks, networks in active areas will restart immediately.
+| /technic_clear_network_data           | Removes all networks and network nodes from the cache
